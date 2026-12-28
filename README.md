@@ -26,6 +26,19 @@ You need the SFO Grimhammer mod, the unit mod you want to change, and any patche
 
 **To use it offline:** press **Code**, then **Download ZIP**, unpack it and open `index.html`.
 
+## Read this before you change a unit
+
+Some SFO units and SFO submods use a **shared limit**, where several units count towards the same number. This version of the tool cannot see those limits and shows the units as "No cap". An update is being tested.
+
+- **Does the unit already have an SFO patch or submod?** Then "No cap" may be wrong, so do not add a cap to it. Cathay, Vampire Counts, Chaos Dwarfs and Skaven units are the most likely ones.
+- **"Copy its buildings and caps" replaces the unit's own buildings.** Be careful with custom factions, landmarks and units with their own way of recruiting. Look at the list of buildings before you save.
+- **Open everything the unit uses:** the mod, every submod and patch for it, and `db.pack` from the game's `data` folder. Without `db.pack`, the tool can tick "Recruits it" for buildings that should only raise the limit.
+- **Keep a copy of your old patch** and test in a new campaign.
+
+If something goes wrong in game, take your patch out first and see if the problem is gone. Please do not ask the authors of the original mods to fix problems that come from a patch you made here.
+
+Thanks to DoubleFishes for finding this.
+
 ## Good to know
 
 - Close the game before you replace a patch.

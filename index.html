@@ -134,6 +134,7 @@ SOFTWARE.
 <div class="drop" id="dM"><b>2. Unit mod and any existing patches</b><p class="m">Include patches you already use, so their changes are kept. A folder can be your Steam Workshop folder for the game, to open every mod at once</p><button data-p="M">Add packs</button> <button id="fold">Add a whole folder</button><ul class="f" id="lM"></ul></div>
 <div class="drop" id="dG"><b>3. Game files (recommended)</b><p class="m">From the game's data folder: db.pack, local_en.pack, ui.pack and ui2.pack. They give real building names, settlement tiers and more unit cards.</p><button data-p="G">Add game files</button><ul class="f" id="lG"></ul></div>
 </div>
+<p class="warn">Before you add a cap or copy buildings: units that already have an SFO patch may use a limit this version cannot see. See "Be careful with these" in the Help.</p>
 <p id="miss" class="warn"></p>
 <p><button id="last" hidden>Open the same packs as last time</button> <span id="st" role="status"></span></p>
 <nav id="tabs" class="row" hidden style="margin:14px 0"><button data-v="U" aria-pressed="true">Units</button><button data-v="L">Change log</button><button data-v="C">Update check</button><button data-v="G">Merge patches</button></nav>
@@ -162,6 +163,12 @@ SOFTWARE.
 <p>Mods from the Steam Workshop: <span class="key">Steam\steamapps\workshop\content\1142710</span>. Every mod has its own numbered folder there. The number is also at the end of the address of the mod's Workshop page.</p>
 <p>Game files: <span class="key">Steam\steamapps\common\Total War WARHAMMER III\data</span></p>
 <p>"Add a whole folder" with the 1142710 folder opens all your mods at once, including SFO if you are subscribed to it. "Open the same packs as last time" saves you from choosing them again.</p></section>
+
+<section id="h-care" data-t="Be careful with these"><h3>Be careful with these</h3>
+<p><b>"No cap" can be wrong.</b> Some SFO units and submods use a shared limit, where several units count towards the same number. This version cannot see it. If a unit already has an SFO patch or submod, do not add a cap. Cathay, Vampire Counts, Chaos Dwarfs and Skaven units are the most likely ones.</p>
+<p><b>Copying replaces buildings.</b> "Copy its buildings and caps" removes the unit's own buildings. Look at the list before you save, above all for custom factions, landmarks and units with their own way of recruiting.</p>
+<p><b>Open db.pack in step 3.</b> Without it, the tool can tick "Recruits it" for buildings that should only raise the limit. Also open every submod and patch for the unit.</p>
+<p><b>If something breaks:</b> take your patch out first and see if the problem is gone. Please do not ask the authors of the original mods to fix problems that come from your own patch.</p></section>
 
 <section id="h-first" data-t="Make your first patch"><h3>Make your first patch</h3>
 <ol><li>Open the SFO pack in step 1 and the unit mod in step 2.</li>
