@@ -49,6 +49,10 @@ Thanks to DoubleFishes for finding that earlier versions could not see shared li
 
 [GUIDE FOR CLAUDE.md](GUIDE%20FOR%20CLAUDE.md) explains how SFO patches work behind the scenes. You do not need it to use the tool.
 
+## Make your own version
+
+You are welcome to copy, change and share this tool under the [MIT License](LICENSE). Press **Fork** at the top of this page to get your own copy. Please keep the licence texts, including the ones in [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
+
 ## Credits
 
 The table layouts come from [RPFM schemas](https://github.com/Frodo45127/rpfm-schemas) by Frodo45127. Compressed files are read with [fzstd](https://github.com/101arrowz/fzstd) by Arjun Barrett. Both are under the MIT License, see [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
