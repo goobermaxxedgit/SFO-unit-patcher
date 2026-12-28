@@ -61,7 +61,12 @@ SFO and the base game also limit units in a second way. The unit keeps `campaign
 - Do not add a normal cap to such a unit. It would have to fit within both.
 - To let a unit join a list: one row in `unit_to_unit_list_junctions_tables`, and `campaign_cap` -1.
 - A list counts only for its faction set. The same unit can be limited for one faction and free for another.
-- Old submods can point at an SFO limit that no building raises any more. In game that can show up as a strange limit such as 0/100, because SFO's faction traits add 100 to every unit in the set `cap`.
+- Old submods can point at an SFO limit that no building raises any more. The unit then shows 0/0 or a strange number such as 0/100.
+
+**SFO's race sets (read from the tables)**
+- Units with a building limit are often in the sets `cap` and `cap_<race>`, for example `cap_emp`. SFO's faction traits add 100 to `cap`, and most take 100 away from the race's own set. For its own race the two cancel out. Units of other races, such as allied recruits, get 100.
+- Some races have no -100, for example Cathay and the Vampire Counts. A unit of theirs in `cap` gets 100 extra. Chaos and Nurgle get far more.
+- So check the sum for the unit's own race. In `cap` but not in a set with -100: the limit does almost nothing. In the race set but not in `cap`: 100 is missing, and the unit cannot be recruited.
 
 ## Recruitment and faction locks
 
