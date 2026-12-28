@@ -2,7 +2,7 @@
 
 Makes units from other mods fit SFO Grimhammer in Total War: WARHAMMER III, without editing any tables by hand.
 
-**[Open the tool](https://YOUR-NAME.github.io/sfo-patch-maker/)** in Chrome or Edge. There is nothing to install. Your files stay on your own computer and nothing is uploaded.
+**[Open the tool](https://goobermaxxedgit.github.io/SFO-unit-patcher/)** in Chrome or Edge. There is nothing to install. Your files stay on your own computer and nothing is uploaded.
 
 ![A unit open in the tool](pictures/units.png)
 
