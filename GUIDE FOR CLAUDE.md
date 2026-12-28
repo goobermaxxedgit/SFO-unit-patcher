@@ -47,6 +47,22 @@ If the user has no way to share large files, note that only the `db\` and `text\
 - With cap 0 and no building that raises it, the unit can never be recruited.
 - The capacity line on a building shows for every owner. It does not prove that the unit can be recruited.
 
+## Shared limits (confirmed in game)
+
+SFO and the base game also limit units in a second way. The unit keeps `campaign_cap` -1, so it looks uncapped. **Always check both ways before you call a unit uncapped.**
+
+- `unit_allowances_tables`: the list, the faction set it counts for and a starting number (`point_cap`). An empty faction set seems to mean everyone.
+- `unit_lists_tables` and `unit_to_unit_list_junctions_tables`: which units are in the list. They all count towards one number.
+- `effect_bonus_value_unit_list_junctions_tables`: effects that raise it, with `unit_allowance_point_cap_mod`. Buildings give them through `building_effects_junction_tables`.
+- `faction_set_items_tables`: which factions a set covers. Rows with `remove` are exceptions.
+
+**Rules**
+- SFO uses this for all its limited Cathay units, Stormfiends and others. The base game uses it for Vampire Counts, Chaos Dwarfs and Nagash. Many submods add their own lists.
+- Do not add a normal cap to such a unit. It would have to fit within both.
+- To let a unit join a list: one row in `unit_to_unit_list_junctions_tables`, and `campaign_cap` -1.
+- A list counts only for its faction set. The same unit can be limited for one faction and free for another.
+- Old submods can point at an SFO limit that no building raises any more. In game that can show up as a strange limit such as 0/100, because SFO's faction traits add 100 to every unit in the set `cap`.
+
 ## Recruitment and faction locks
 
 - `building_units_allowed_tables`: which buildings offer the unit.
@@ -112,6 +128,8 @@ Packs saved by the tool hold their log in `notes.rpfm_reserved`, as `SFO_PATCH_M
 - Every key a row points to must exist: weapons, effects, buildings, abilities.
 - A change of numbers only must not touch recruitment, permission or cap tables.
 - Every limited unit has a building that raises its cap, a building that recruits it, and a permission.
+- No unit has both a cap of its own and a shared limit for the same factions, unless its author wanted that.
+- The unit's own recruitment buildings are still there, above all for custom factions and landmarks.
 - Open the pack in the patch maker, look at "Update check" and try undoing the changes.
 
 ## Testing in game

@@ -9,6 +9,7 @@ Makes units from other mods fit SFO Grimhammer in Total War: WARHAMMER III, with
 ## What it does
 
 - Give units SFO-style limits from buildings
+- See limits that several units share, and let a unit join one of SFO's
 - Choose which buildings and factions can recruit them
 - Change price, stats, traits, abilities and auto resolve values, with an SFO unit beside them to compare
 - See every change you have made, and undo it
@@ -22,22 +23,20 @@ Your changes are saved as a small patch of their own. The original mods are neve
 1. Open the tool and press **Help** in the top right corner.
 2. Read "Make your first patch".
 
-You need the SFO Grimhammer mod, the unit mod you want to change, and any patches you already use for it.
+You need the SFO Grimhammer mod, the unit mod you want to change, any patches you already use for it, and the game's `db.pack`.
 
 **To use it offline:** press **Code**, then **Download ZIP**, unpack it and open `index.html`.
 
 ## Read this before you change a unit
 
-Some SFO units and SFO submods use a **shared limit**, where several units count towards the same number. This version of the tool cannot see those limits and shows the units as "No cap". An update is being tested.
-
-- **Does the unit already have an SFO patch or submod?** Then "No cap" may be wrong, so do not add a cap to it. Cathay, Vampire Counts, Chaos Dwarfs and Skaven units are the most likely ones.
-- **"Copy its buildings and caps" replaces the unit's own buildings.** Be careful with custom factions, landmarks and units with their own way of recruiting. Look at the list of buildings before you save.
-- **Open everything the unit uses:** the mod, every submod and patch for it, and `db.pack` from the game's `data` folder. Without `db.pack`, the tool can tick "Recruits it" for buildings that should only raise the limit.
+- **Open everything the unit uses:** the mod, every submod and patch for it, and `db.pack` from the game's `data` folder. If a pack is missing, the tool cannot see what is in it, and your patch may cancel its work.
+- **"Shared limit" means the unit is already limited.** Several units count towards the same number. Do not give such a unit a cap of its own, because it then has to fit within both.
+- **Look at the red text before you save.** It tells you if a building stops recruiting the unit. Be extra careful with custom factions, landmarks and units with their own way of recruiting.
 - **Keep a copy of your old patch** and test in a new campaign.
 
 If something goes wrong in game, take your patch out first and see if the problem is gone. Please do not ask the authors of the original mods to fix problems that come from a patch you made here.
 
-Thanks to DoubleFishes for finding this.
+Thanks to DoubleFishes for finding that earlier versions could not see shared limits.
 
 ## Good to know
 
