@@ -6,6 +6,8 @@ Makes units from other mods fit SFO Grimhammer in Total War: WARHAMMER III, with
 
 ![A unit open in the tool](pictures/units.png)
 
+> **Update your older patches.** Until 29 December 2026, a building you unticked under "Recruits it" could still recruit the unit in game. This is fixed. If you unticked a building, open your patch together with its mods and save it again. "Update check" tells you if a patch needs it.
+
 ## What it does
 
 - Give units SFO-style limits from buildings

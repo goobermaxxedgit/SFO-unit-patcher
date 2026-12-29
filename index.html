@@ -178,7 +178,7 @@ SOFTWARE.
 <table><tbody>
 <tr><td><b>Its own cap</b></td><td>The unit gets a limit of its own. Set how much each building raises it. With +2 on a barracks and three such barracks, you can have 6.</td></tr>
 <tr><td><b>Share one cap</b></td><td>The unit uses the same limit as an SFO unit. If the limit is 4, you can have 4 of the two together. Only SFO's own buildings raise it.</td></tr>
-<tr><td><b>Leave its cap as it is</b></td><td>The tool does not touch the limit.</td></tr>
+<tr><td><b>Leave its cap as it is</b></td><td>The tool does not touch the limit. Units without a limit start on this. Choose "Its own cap" to give them one.</td></tr>
 </tbody></table>
 <h4>Shared limits</h4><p>Some units count towards the same number. In SFO, for example, all Stormfiends share one limit. Many submods use this too: the unit shows "Shared limit" in the list, and the tool tells you which units share it, for which factions and which buildings raise it.</p>
 <p>Do not give such a unit a cap of its own. Both limits would count, and the unit has to fit within both. If that has already happened, the list says "Limited twice", and you can press "Keep only the shared limit".</p>
@@ -188,6 +188,7 @@ SOFTWARE.
 
 <section id="h-who" data-t="Choose buildings and factions"><h3>Choose who can recruit it, and where</h3>
 <p><b>Buildings:</b> tick "Recruits it" for each building that should offer the unit. Search under the table to add another one. A building can raise the cap without recruiting the unit, and the other way round. Red text at the bottom tells you if a building stops recruiting the unit because of your patch.</p>
+<p>Patches saved with this tool on or before 29 December 2026: a building you unticked could still recruit the unit in game. Open the patch with its mods and save it again. The Update check tells you if a patch needs it.</p>
 <p><b>Factions:</b> choose "Only the factions I choose" and add them. Everyone else loses the unit, even if they own the right building.</p>
 <p>A building may still show "+2 capacity" for a faction that cannot recruit the unit. That line alone does not mean the lock failed.</p></section>
 
@@ -210,7 +211,8 @@ SOFTWARE.
 
 <section id="h-rm" data-t="Remove a unit"><h3>Remove a unit</h3>
 <p>"Remove unit" at the top of a unit takes it out of recruitment, custom battles and the armies the game puts together itself. Useful when two mods add the same regiment.</p>
-<p>Units already in an army stay. You can bring the unit back in the tool later, but a campaign you have already started may keep blocking it.</p></section>
+<p>Units already in an army stay. You can bring the unit back in the tool later, but a campaign you have already started may keep blocking it.</p>
+<p>Some mods hand units out with a script. Such a unit can still show as a locked card in Raise Dead or among the regiments of renown, but nobody can recruit it.</p></section>
 
 <section id="h-edit" data-t="Change an existing patch"><h3>Change an existing patch</h3>
 <p><b>Made with this tool:</b> open it in step 2 together with SFO and its unit mod. Your earlier choices are filled in. Save with the same name to replace it. Edit one patch at a time.</p>
@@ -333,6 +335,7 @@ const RACE={hef:'High Elves',def:'Dark Elves',emp:'Empire',vmp:'Vampire Counts',
 const LORD={"wh2_main_def_naggarond":"Malekith","wh2_main_def_cult_of_pleasure":"Morathi","wh2_main_def_har_ganeth":"Hellebron","wh2_main_def_hag_graef":"Malus Darkblade","wh2_dlc11_def_the_blessed_dread":"Lokhir Fellheart","wh2_twa03_def_rakarth":"Rakarth","wh2_main_hef_eataine":"Tyrion","wh2_main_hef_order_of_loremasters":"Teclis","wh2_main_hef_avelorn":"Alarielle","wh2_main_hef_nagarythe":"Alith Anar","wh2_main_hef_yvresse":"Eltharion","wh2_dlc15_hef_imrik":"Imrik","wh3_dlc27_hef_aislinn":"Aislinn","wh2_main_lzd_hexoatl":"Mazdamundi","wh2_main_lzd_last_defenders":"Kroq-Gar","wh2_dlc12_lzd_cult_of_sotek":"Tehenhauin","wh2_main_lzd_tlaqua":"Tiktaq'to","wh2_dlc13_lzd_spirits_of_the_jungle":"Nakai","wh2_main_lzd_itza":"Gor-Rok","wh2_dlc17_lzd_oxyotl":"Oxyotl","wh2_main_skv_clan_mors":"Queek","wh2_main_skv_clan_pestilens":"Skrolk","wh2_dlc09_skv_clan_rictus":"Tretch","wh2_main_skv_clan_skryre":"Ikit Claw","wh2_main_skv_clan_eshin":"Snikch","wh2_main_skv_clan_moulder":"Throt","wh2_dlc09_tmb_khemri":"Settra","wh2_dlc09_tmb_lybaras":"Khalida","wh2_dlc09_tmb_exiles_of_nehek":"Khatep","wh2_dlc09_tmb_followers_of_nagash":"Arkhan","wh2_dlc11_cst_vampire_coast":"Luthor Harkon","wh2_dlc11_cst_noctilus":"Count Noctilus","wh2_dlc11_cst_pirates_of_sartosa":"Aranessa","wh2_dlc11_cst_the_drowned":"Cylostra","wh_main_emp_empire":"Karl Franz","wh2_dlc13_emp_golden_order":"Balthasar Gelt","wh2_dlc13_emp_the_huntmarshals_expedition":"Markus Wulfhart","wh3_main_emp_cult_of_sigmar":"Volkmar","wh_main_emp_wissenland":"Elspeth von Draken","wh_main_dwf_dwarfs":"Thorgrim","wh_main_dwf_karak_kadrin":"Ungrim","wh_main_dwf_karak_izor":"Belegar","wh3_main_dwf_the_ancestral_throng":"Grombrindal","wh2_dlc17_dwf_thorek_ironbrow":"Thorek","wh3_dlc25_dwf_malakai":"Malakai","wh_main_grn_greenskins":"Grimgor","wh_main_grn_crooked_moon":"Skarsnik","wh_main_grn_orcs_of_the_bloody_hand":"Wurrzag","wh2_dlc15_grn_broken_axe":"Grom","wh2_dlc15_grn_bonerattlaz":"Azhag","wh3_dlc26_grn_gorbad_ironclaw":"Gorbad","wh_main_vmp_vampire_counts":"Mannfred","wh_main_vmp_schwartzhafen":"Vlad and Isabella","wh3_main_vmp_caravan_of_blue_roses":"Helman Ghorst","wh2_dlc11_vmp_the_barrow_legion":"Heinrich Kemmler","wh3_dlc29_vmp_neferata":"Neferata","wh3_dlc29_nag_host_of_nagash":"Nagash","wh_main_brt_bretonnia":"Louen Leoncoeur","wh_main_brt_bordeleaux":"Alberic","wh_main_brt_carcassonne":"Fay Enchantress","wh2_dlc14_brt_chevaliers_de_lyonesse":"Repanse","wh_dlc03_bst_beastmen":"Khazrak","wh2_dlc17_bst_malagor":"Malagor","wh2_dlc17_bst_taurox":"Taurox","wh_dlc05_bst_morghur_herd":"Morghur","wh_dlc05_wef_wood_elves":"Orion","wh_dlc05_wef_argwylon":"Durthu","wh2_dlc16_wef_sisters_of_twilight":"Sisters of Twilight","wh2_dlc16_wef_drycha":"Drycha","wh_dlc08_nor_norsca":"Wulfrik","wh_dlc08_nor_wintertooth":"Throgg","wh3_dlc27_nor_sayl":"Sayl","wh_main_chs_chaos":"Archaon","wh3_main_chs_shadow_legion":"Be'lakor","wh3_dlc20_chs_azazel":"Azazel","wh3_dlc20_chs_festus":"Festus","wh3_dlc20_chs_kholek":"Kholek","wh3_dlc20_chs_sigvald":"Sigvald","wh3_dlc20_chs_valkia":"Valkia","wh3_dlc20_chs_vilitch":"Vilitch","wh3_main_kho_exiles_of_khorne":"Skarbrand","wh3_dlc26_kho_arbaal":"Arbaal","wh3_dlc26_kho_skulltaker":"Skulltaker","wh3_main_nur_poxmakers_of_nurgle":"Ku'gath","wh3_dlc25_nur_epidemius":"Epidemius","wh3_dlc25_nur_tamurkhan":"Tamurkhan","wh3_main_sla_seducers_of_slaanesh":"N'Kari","wh3_dlc27_sla_masque_of_slaanesh":"The Masque","wh3_main_tze_oracles_of_tzeentch":"Kairos","wh3_dlc24_tze_the_deceivers":"The Changeling","wh3_main_dae_daemon_prince":"Daemon Prince","wh3_main_ksl_the_ice_court":"Katarin","wh3_main_ksl_the_great_orthodoxy":"Kostaltyn","wh3_main_ksl_ursun_revivalists":"Boris Ursus","wh3_dlc24_ksl_daughters_of_the_forest":"Mother Ostankya","wh3_main_cth_the_northern_provinces":"Miao Ying","wh3_main_cth_the_western_provinces":"Zhao Ming","wh3_dlc24_cth_the_celestial_court":"Yuan Bo","wh3_main_ogr_goldtooth":"Greasus","wh3_main_ogr_disciples_of_the_maw":"Skrag","wh3_dlc26_ogr_golgfag":"Golgfag","wh3_dlc23_chd_astragoth":"Astragoth","wh3_dlc23_chd_legion_of_azgorh":"Drazhoath","wh3_dlc23_chd_zhatan":"Zhatan"};
 const race=k=>k.split('_').find(x=>RACE[x])||'';
 const pretty=k=>{const s=k.replace(/^(wh\d*_)?((main|dlc|pro|twa|cp)\d*_)?/,'').replace(/^(sc|special|horde)_/,'').split('_').filter(x=>!RACE[x]&&!/^(inf|cav|mon|art|veh|building)$/.test(x)).join(' ');return s?s[0].toUpperCase()+s.slice(1):k};
+const OLDT={building_units_allowed:'building_units_allowed_tables',building_effects_junction:'building_effects_junction_tables'};
 let sfo=null,mods=[],M=null,E=new Map(),cur=null,handles={S:null,M:[],G:[]},game=[];
 const core=p=>p===sfo||!!p&&!!p.base;
 const cmp=(a,b)=>a<b?-1:a>b?1:0;
@@ -400,10 +403,12 @@ const ROM=['','I','II','III','IV','V'];
 const binfo=b=>{const r=M.lv.get(b);if(!r)return'';const c=M.ch.get(r.chain),i=c.indexOf(r)+1,q=r.primary_slot_building_building_level_requirement,ct=text('building_chains_chain_tooltip_'+r.chain);return[ct&&ct!==bname(b)?ct:'',c.length>1?'level '+i+' of '+c.length:'',q>0?'needs settlement tier '+(ROM[q]||q):''].filter(Boolean).join(', ')};
 const blabel=b=>{const q=M.lv.get(b)?.primary_slot_building_building_level_requirement;return bname(b)+(q>0?' (tier '+(ROM[q]||q)+')':'')};
 const ownCap=u=>(M.caps.get(u)||[]).find(x=>!x.sfo&&x.size===1);
+const dead0=u=>M.unit.get(u)?.r.campaign_cap===0&&!(M.caps.get(u)||[]).length&&(M.alBy.get(u)||[]).length>0;
+const KEPT=new Set;/* units where the user picked "Leave its cap as it is" */
 function current(u){const o=ownCap(u),m=new Map;
  for(const r of M.alBy.get(u)||[])if(!m.has(r.building))m.set(r.building,{b:r.building,rec:true,val:0});
  if(o)for(const r of o.rows){const x=m.get(r.building)||{b:r.building,rec:false};m.set(r.building,{...x,val:r.value,scope:r.effect_scope,dm:r.value_damaged,ru:r.value_ruined,ctx:r.context_requirement})}
- const x=M.exc.get(u)||[],a=M.alBy.get(u)||[];return{mode:!o&&shared(u)?.main?'keep':'own',share:null,rows:[...m.values()],fac:a.length&&a.every(r=>r.faction)?[...new Set(a.map(r=>r.faction))]:x.length&&!M.grp.has(u)?x.filter(r=>r.allowed).map(r=>r.faction):null}}
+ const x=M.exc.get(u)||[],a=M.alBy.get(u)||[];return{mode:!o&&(shared(u)?.main||!dead0(u))?'keep':'own',share:null,rows:[...m.values()],fac:a.length&&a.every(r=>r.faction)?[...new Set(a.map(r=>r.faction))]:x.length&&!M.grp.has(u)?x.filter(r=>r.allowed).map(r=>r.faction):null}}
 /* who can recruit a unit, and whether a shared limit covers most of them */
 const whoF=u=>{const s=new Set((M.exc.get(u)||[]).filter(r=>r.allowed).map(r=>r.faction));for(const g of M.grp.get(u)||[])for(const f of M.gAll.get(g)||[])s.add(f);return s};
 function shared(u){if(M.sc.has(u))return M.sc.get(u);const L=M.sh.get(u);let o=null;if(L){const w=whoF(u),c=new Set;let all=!w.size;for(const l of L)for(const s of l.sets){const f=M.fsOf(s.fs);if(f==='all'||!f)all=true;else for(const x of f)c.add(x)}o={L,main:all||[...w].filter(f=>c.has(f)).length>=w.size/2}}M.sc.set(u,o);return o}
@@ -418,7 +423,7 @@ function sharePanel(u){const s=shared(u);if(!s)return'';
 function generate(only){
  const T={},add=(t,v,r)=>((T[t]||(T[t]={}))[v]||(T[t][v]=[])).push(r),L=[];
  const USED={unit_to_unit_list_junctions_tables:0,building_effects_junction_tables:0,building_units_allowed_tables:4,effect_bonus_value_ids_unit_sets_tables:0,effects_tables:0,twad_key_deletes_tables:0,unit_set_to_unit_junctions_tables:1,unit_sets_tables:2};
- const keys=new Set([...M.allow.values()].map(x=>x.r.key)),gone=new Map,clear=new Set,cutK=new Set,cutAb=new Set,rm=new Set,O=[],del=(n,k)=>add('twad_key_deletes_tables',0,{key:String(k),table_name:n});
+ const keys=new Set([...M.allow.values()].map(x=>x.r.key)),gone=new Map,clear=new Set,cutK=new Set,cutAb=new Set,rm=new Set,cutBE=new Set,O=[],del=(n,k)=>add('twad_key_deletes_tables',0,{key:String(k),table_name:n});
  for(const[u,e]of[...E].sort((a,b)=>cmp(a[0],b[0]))){if(only&&!only.has(u))continue;const src=M.unit.get(u);if(!src)continue;if(e.rm){rm.add(u);add('main_units_tables',src.v,{...src.r,campaign_cap:0});continue}
   /* limit a unit the way SFO does: list its factions, drop the race-wide permission, leave building entries without a faction */
   const now=current(u).fac,good=!M.grp.has(u)&&!(M.alBy.get(u)||[]).some(r=>r.faction),relock=!e.so&&e.fac&&!(good&&now&&now.length===e.fac.length&&now.every(f=>e.fac.includes(f)))&&!(e.mode==='drop'&&JSON.stringify(now)===JSON.stringify(e.fac));
@@ -429,22 +434,26 @@ function generate(only){
   const cap0=!e.so&&e.mode!=='keep'&&!same,q=e.st||{};if(cap0||'cost'in q||'up'in q||'men'in q||'acm'in q||'acs'in q)add('main_units_tables',src.v,{...src.r,num_men:q.men??src.r.num_men,campaign_cap:cap0?(e.mode==='drop'||e.mode==='share'&&/^list:/.test(e.share)?-1:0):src.r.campaign_cap,recruitment_cost:q.cost??src.r.recruitment_cost,upkeep_cost:q.up??src.r.upkeep_cost,melee_cp:q.acm??src.r.melee_cp,missile_cp:q.acs??src.r.missile_cp});
   if(e.st)genStats(u,e,add,L,cutAb);if(e.so)continue;
   const member=s=>add('unit_set_to_unit_junctions_tables',1,{exclude:false,unit_caste:null,unit_category:null,unit_class:null,unit_record:u,unit_set:s});
-  if(e.mode==='share'&&/^list:/.test(e.share))add('unit_to_unit_list_junctions_tables',0,{unit:u,unit_list:e.share.slice(5)});else if(e.mode==='share')member(e.share);else if(e.mode==='drop'){const o=ownCap(u);if(o)for(const r of o.rows)del('building_effects_junction',r.building+o.effect)}
+  if(e.mode==='share'&&/^list:/.test(e.share))add('unit_to_unit_list_junctions_tables',0,{unit:u,unit_list:e.share.slice(5)});else if(e.mode==='share')member(e.share);else if(e.mode==='drop'){const o=ownCap(u);if(o)for(const r of o.rows)cutBE.add(r.building+'|'+o.effect)}
   else if(e.mode==='own'&&!same){const o=ownCap(u),fx=o?o.effect:'cap_'+u,set=o?o.set:'cap_'+u;
    add('unit_sets_tables',2,{key:set,use_unit_exp_level_range:false,min_unit_exp_level_inclusive:-1,max_unit_exp_level_inclusive:-1,special_category:null});member(set);
    add('effects_tables',0,{effect:fx,icon:'unit_capacity.png',priority:10000,icon_negative:'unit_capacity.png',category:'campaign',is_positive_value_good:true});
    add('effect_bonus_value_ids_unit_sets_tables',0,{bonus_value_id:'unit_cap',effect:fx,unit_set:set});
    L.push(['effects_description_'+fx,uname(u)+' capacity: %+n']);
    const keep=new Set;for(const x of e.rows)if(x.val>0){keep.add(x.b);add('building_effects_junction_tables',0,{building:x.b,effect:fx,effect_scope:x.scope||SCOPE,value:x.val,value_damaged:x.dm||0,value_ruined:x.ru||0,context_requirement:x.ctx||''})}
-   if(o)for(const r of o.rows)if(!keep.has(r.building))del('building_effects_junction',r.building+fx)}
+   if(o)for(const r of o.rows)if(!keep.has(r.building))cutBE.add(r.building+'|'+fx)}
   const rec=new Set(e.rows.filter(x=>x.rec).map(x=>x.b)),have=new Set;
-  for(const r of M.alBy.get(u)||[]){if(!rec.has(r.building)){cutK.add(r.key);continue}if(relock&&r.faction)clear.add(r.key);have.add(r.building)}
+  for(const r of M.alBy.get(u)||[]){if(!rec.has(r.building)){cutK.add(r.key+'|'+u);continue}if(relock&&r.faction)clear.add(r.key);have.add(r.building)}
   for(const b of rec)if(!have.has(b)){let h=2166136261;for(const c of u+'|'+b)h=Math.imul(h^c.charCodeAt(0),16777619)>>>0;let k=1900000000+h%99999999;while(keys.has(k))k++;keys.add(k);
    add('building_units_allowed_tables',4,{building:b,unit:u,XP:0,key:k,conditions:0,faction:null,enabled:false})}}
  /* table files that lose or change rows are written again under their own name, so they take the place of the mod's file */
- const again=x=>!x.pack.base&&x.rows.some(r=>rm.has(r.unit)||clear.has(r.key));for(const k of cutK)if(M.files('building_units_allowed_tables').some(x=>!again(x)&&x.rows.some(r=>r.key===k)))del('building_units_allowed',k);
+ /* the game did not remove a mod's row through its delete table (seen with a recruitment row and a permission row), so only base game rows go there */
+ const inBase=(t,f)=>M.files(t).some(x=>x.pack.base&&x.rows.some(f));
+ for(const k of new Set([...cutK].map(x=>x.split('|')[0])))if(inBase('building_units_allowed_tables',r=>String(r.key)===k))del('building_units_allowed',k);
+ for(const k of cutBE)if(inBase('building_effects_junction_tables',r=>r.building+'|'+r.effect===k))del('building_effects_junction',k.replace('|',''));
  const redo=(t,cut,fix,ok)=>{for(const x of M.files(t))if(!x.pack.base&&(ok?ok(x):x.rows.some(r=>cut(r)||fix&&fix(r))))O.push(['db\\'+t+'\\'+x.f,encode(t,x.v,x.rows.filter(r=>!cut(r)).map(r=>fix&&fix(r)||r))])};
- redo('building_units_allowed_tables',r=>rm.has(r.unit)||cutK.has(r.key),r=>clear.has(r.key)?{...r,faction:null}:null,again);
+ redo('building_units_allowed_tables',r=>rm.has(r.unit)||cutK.has(r.key+'|'+r.unit),r=>clear.has(r.key)?{...r,faction:null}:null);
+ if(cutBE.size)redo('building_effects_junction_tables',r=>cutBE.has(r.building+'|'+r.effect));
  redo('units_to_groupings_military_permissions_tables',r=>rm.has(r.unit)||gone.has(r.unit));
  redo('units_to_exclusive_faction_permissions_tables',r=>rm.has(r.key)||gone.has(r.key)&&!gone.get(r.key).includes(r.faction));
  if(cutAb.size)redo('land_units_to_unit_abilites_junctions_tables',r=>cutAb.has(r.land_unit+'|'+r.ability));
@@ -515,7 +524,11 @@ async function into(D){const m=await rawFiles(D),before=snap(new Map([...m].map(
  const tw=new Set;for(const t in g.T)for(const v in g.T[t]){let f=base,x=fileOf(m,t,f);if(x&&x.v!==+v){f=base+'_v'+v;x=fileOf(m,t,f)}if(!x){x={t,f,v:+v,rows:[]};m.set('db\\'+t+'\\'+f,x)}
   for(const r of g.T[t][v]){const k=kid(t,r),i=x.rows.findIndex(y=>kid(t,y)===k);if(i<0)x.rows.push(r);else x.rows[i]=r;if(t==='twad_key_deletes_tables')tw.add(r.table_name+'|'+r.key);else tw.add('+'+t.replace(/_tables$/,'')+'|'+dkey(t,r))}}
  {const x=fileOf(m,'twad_key_deletes_tables',base);if(x){const live=new Map;x.rows=x.rows.filter(r=>{const t=r.table_name+'_tables';if(!(g.T.twad_key_deletes_tables?.[0]||[]).some(y=>y.table_name===r.table_name&&y.key===r.key)||!SCHEMA[t])return true;if(!live.has(t))live.set(t,new Set(rest.flatMap(p=>p.tables.filter(y=>y.t===t).flatMap(y=>y.rows.map(z=>dkey(t,z))))));return live.get(t).has(r.key)})}}
- for(const[n,b]of g.O){const a=n.split('\\');m.set(n,{t:a[1],f:a.slice(2).join('\\'),...decode(b,a[1]),keep:true})}
+ healOld(D,m);
+ for(const[n,b]of g.O){const a=n.split('\\'),t=a[1],f=a.slice(2).join('\\'),d=decode(b,t),old=[...m.values()].find(x=>x.t===t&&x.f.toLowerCase()===f.toLowerCase());
+  if(!old){m.set(n,{t,f,...d,keep:true});continue}
+  const src=new Map((M.files(t).find(x=>x.f.toLowerCase()===f.toLowerCase())?.rows||[]).map(r=>[kid(t,r),r])),now=new Map(d.rows.map(r=>[kid(t,r),r]));
+  old.rows=old.rows.flatMap(r=>{const k=kid(t,r);if(!src.has(k))return[r];if(!now.has(k))return[];return[same(r,src.get(k))?now.get(k):r]})}
  for(const x of m.values())if(x.rows)x.rows=x.t==='twad_key_deletes_tables'?x.rows.filter(r=>!tw.has('+'+r.table_name+'|'+r.key)):x.rows.filter(r=>!tw.has(x.t.replace(/_tables$/,'')+'|'+dkey(x.t,r)));
  if(g.L.length){let x=[...m.values()].find(y=>y.loc);if(!x){x={loc:[]};m.set('text\\db\\'+base+'.loc',x)}for(const[k,v]of g.L){const y=x.loc.find(z=>z[0]===k);if(y)y[1]=v;else x.loc.push([k,v,0])}}
  if(g.rm.length){const[n,b]=luaFile(base,g.rm),was=m.get(n);if(was)m.set(n,{b:luaFile(base,[...new Set([...[...td8.decode(was.b).matchAll(/^\t"([^"]+)"/gm)].map(x=>x[1]),...g.rm])])[1]});else m.set(n,{b})}
@@ -570,8 +583,15 @@ function checkRecipe(P){const out=new Map,miss=new Map,S=P.src;if(!S)return null
   for(const[k,l]of[['men','Soldiers'],...SF])if(k in S[u].s&&!eq(S[u].s[k],now[k]))(e?.st&&k in e.st?a.own:a.hid).push([l,S[u].s[k],now[k],e?.st?.[k]]);
   const b=[...new Set((M.alBy.get(u)||[]).map(r=>r.building))].sort(),p=S[u].b.filter(x=>!b.includes(x)),q=b.filter(x=>!S[u].b.includes(x));if(q.length)a.hid.push(['New building',"-",q.map(bname).join(', ')]);if(p.length)a.hid.push(['No longer from',p.map(bname).join(', '),'-']);if(a.hid.length||a.own.length)out.set(u,a)}
  for(const[u]of P.recipe)if(!M.unit.has(u))miss.set(u,u);return{out,miss,fix:[]}}
+/* rows of other mods that a patch tried to take out through the game's delete table */
+const weak=P=>P.tables.filter(x=>x.t==='twad_key_deletes_tables').flatMap(x=>x.rows).filter(d=>OLDT[d.table_name]&&[sfo,...mods].some(q=>q&&q!==P&&!own(q)&&q.tables.some(y=>y.t===OLDT[d.table_name]&&y.rows.some(r=>dkey(y.t,r)===d.key))));
+/* do what those lines were meant to do: write the mod's file again without the rows */
+function healOld(D,m){const W=weak(D);if(!W.length)return;const del=fileOf(m,'twad_key_deletes_tables',D.tables.find(x=>x.t==='twad_key_deletes_tables').f);
+ for(const[tn,t]of Object.entries(OLDT)){const ks=new Set(W.filter(d=>d.table_name===tn).map(d=>d.key));if(!ks.size)continue;
+  for(const x of M.files(t)){if(x.pack.base||x.pack===D||!x.rows.some(r=>ks.has(dkey(t,r))))continue;if(!fileOf(m,t,x.f))m.set('db\\'+t+'\\'+x.f,{t,f:x.f,v:x.v,rows:x.rows.filter(r=>!ks.has(dkey(t,r))).map(r=>({...r})),keep:true})}
+  if(del)del.rows=del.rows.filter(d=>d.table_name!==tn||!ks.has(d.key)||M.files(t).some(x=>x.pack.base&&x.rows.some(r=>dkey(t,r)===d.key)))}}
 function updView(){const el=$('vC'),ps=mods.filter(own);let h='<h2>Update check</h2><p class="m">Compares your patches with the mods you have open now. Open the newest version of each mod first. The quickest way is "Add a whole folder" in step 2 with your Steam Workshop folder for the game.</p>';
- for(const p of ps){const r=p.recipe?checkRecipe(p):checkDirect(p);h+=`<h3>${esc(p.name)}</h3>`;if(!r){h+='<p class="m">This patch was saved before the tool kept this information. Save it once, and the check works from then on.</p>';continue}
+ for(const p of ps){const r=p.recipe?checkRecipe(p):checkDirect(p),wk=weak(p).length;h+=`<h3>${esc(p.name)}</h3>`;if(wk)h+=`<p class="warn">${wk} ${wk===1?'line':'lines'} in this patch may not work: an older version of this tool switched buildings off in a way the game can ignore. ${p.recipe?'Save the patch again to fix it.':'It is fixed the next time you save a change into this pack.'}</p>`;if(!r){h+='<p class="m">This patch was saved before the tool kept this information. Save it once, and the check works from then on.</p>';continue}
   const was=new Map((p.note?.p||[]).map(x=>[x[0].toLowerCase(),x])),ch=mods.concat(sfo).filter(x=>!own(x)&&was.has(x.name.toLowerCase())&&was.get(x.name.toLowerCase())[1]!==x.file.size);
   if(ch.length)h+=`<p>Changed since you last saved: ${ch.map(x=>esc(x.name)).join(', ')}.</p>`;
   if(!r.out.size)h+='<p style="color:var(--ok)">Nothing your patch depends on has changed'+(r.miss.size?' in the mods you have open':'')+'.</p>';
@@ -689,7 +709,7 @@ function list(){const q=$('q').value.trim().toLowerCase(),f=$('flt').value;let l
  $('units').innerHTML=h;watch($('units'));
  $('cnt').textContent=E.size?E.size+(E.size===1?' unit':' units')+' in this patch':'No units in this patch yet';const nc=pending().length;if(E.size)$('cnt').textContent+=nc?', '+nc+' not saved yet':', all saved';$('save').disabled=!E.size}
 function problems(u,e,hard){const w=[];if(e.rm||e.so)return w;if(e.fac&&!e.fac.length)w.push('No faction is chosen, so nobody can recruit this unit. Add a faction.');if(!e.rows.some(x=>x.rec)&&(e.mode!=='keep'||M.alBy.has(u)))w.push('No building recruits this unit, so it cannot be built.');
- if(e.mode==='own'&&!e.rows.some(x=>x.val>0))w.push('No building raises the cap, so the limit stays at 0 and it cannot be recruited. Set a number below, or choose to leave its cap as it is.');if(hard)return w;
+ if(e.mode==='own'&&!e.rows.some(x=>x.val>0))w.push('No building raises the cap, so the limit stays at 0 and nobody can recruit it. Enter a number under "Raises cap by", or choose "Leave its cap as it is" under Cap.');if(hard)return w;
  const s=shared(u),nm=a=>{const n=[...new Set(a.map(bname))];return esc(n.slice(0,5).join(', '))+(n.length>5?' and '+(n.length-5)+' more':'')},rec=new Set(e.rows.filter(x=>x.rec).map(x=>x.b)),lost=(M.alBy.get(u)||[]).map(r=>r.building).filter(b=>!rec.has(b));
  if(e.mode==='own'&&s?.main)w.push('This unit already has a shared limit, and your cap comes on top. The unit then has to fit within both. To avoid that, choose '+(ownCap(u)?'"Keep only the shared limit" above.':'"Leave its cap as it is" above.'));
  if(e.mode==='share'&&/^list:/.test(e.share||'')){const l=M.refs.find(x=>x.c.set===e.share)?.c.list,f=l&&l.sets.map(x=>M.fsOf(x.fs)),wf=whoF(u);if(f&&f.every(x=>x&&x!=='all')&&wf.size&&[...wf].filter(x=>f.some(y=>y.has(x))).length<wf.size/2)w.push('That shared limit is only for '+esc(fsText(l))+'. Other factions that can recruit this unit get no limit at all.')}
@@ -792,16 +812,16 @@ function editor(){const el=$('ed');if(!cur){el.innerHTML='<p class="m">Choose a 
  if($('dn'))$('dn').onchange=x=>{const v=x.target.value.trim();if(v){const n=C();n.name=v;set(n)}};
  $('ref').onchange=x=>{refSel=x.target.value;editor()};
  if($('rp'))$('rp').onchange=x=>{REP=x.target.checked};if($('drop'))$('drop').onclick=()=>{const n=C();delete n.so;n.mode='drop';set(n)};if($('own'))$('own').onclick=()=>{const n=C();n.mode='own';set(n)};
- $('cp').onclick=()=>{const known=game.some(p=>p.tables.length),hb=new Set((M.alBy.get(ref.u)||[]).map(y=>y.building)),keep=!REP,m=new Map;if(keep)for(const x of e.rows)m.set(x.b,{...x});const kept=[...m.values()].filter(x=>x.rec).length;let un=0;
+ $('cp').onclick=()=>{const md=e.mode==='keep'&&!KEPT.has(u)&&!shared(u)?.main&&ref.c.rows.some(x=>x.value>0)?'own':e.mode;const known=game.some(p=>p.tables.length),hb=new Set((M.alBy.get(ref.u)||[]).map(y=>y.building)),keep=!REP,m=new Map;if(keep)for(const x of e.rows)m.set(x.b,{...x});const kept=[...m.values()].filter(x=>x.rec).length;let un=0;
   for(const x of ref.c.rows){const rec=hb.has(x.building);if(!rec&&!known)un++;m.set(x.building,{b:x.building,rec:rec||!!m.get(x.building)?.rec,val:x.value,scope:x.effect_scope,dm:x.value_damaged,ru:x.value_ruined,ctx:x.context_requirement})}
   for(const b of hb)if(race(b)===race(ref.u)){const w=m.get(b);if(w)w.rec=true;else m.set(b,{b,rec:true,val:0})}
-  CPM.set(u,[kept?'Kept the '+(kept===1?'building that already recruits it':kept+' buildings that already recruit it')+'.':'',e.mode==='keep'?'Only the buildings were copied. The limit stays as it is.':'',un?'It is not known whether '+un+(un===1?' of the copied buildings recruits':' of the copied buildings recruit')+' units, so "Recruits it" is not ticked there. Open db.pack in step 3 and copy again to get this right.':''].filter(Boolean).join(' '));
-  set({...e,share:e.mode==='share'?ref.c.set:null,rows:[...m.values()]})};
+  CPM.set(u,[kept?'Kept the '+(kept===1?'building that already recruits it':kept+' buildings that already recruit it')+'.':'',md==='keep'?'Only the buildings were copied. The limit stays as it is.':md!==e.mode?'The unit now has its own cap.':'',un?'It is not known whether '+un+(un===1?' of the copied buildings recruits':' of the copied buildings recruit')+' units, so "Recruits it" is not ticked there. Open db.pack in step 3 and copy again to get this right.':''].filter(Boolean).join(' '));
+  set({...e,mode:md,share:md==='share'?ref.c.set:null,rows:[...m.values()]})};
  const FC=()=>{const n=C();if(!E.has(u)&&!o)n.mode='keep';return n};
  for(const x of el.querySelectorAll('[name=fm]'))x.onchange=()=>{const n=FC();n.fac=x.value==='only'?(current(u).fac||[]):null;set(n)};
  if($('fa'))$('fa').onchange=x=>{if(x.target.value){const n=FC();n.fac.push(x.target.value);set(n)}};
  for(const x of el.querySelectorAll('[data-fd]'))x.onclick=()=>{const n=FC();n.fac.splice(+x.dataset.fd,1);set(n)};
- for(const x of el.querySelectorAll('[name=md]'))x.onchange=()=>{const n=C();n.mode=x.value;n.share=x.value==='share'?(ref?ref.c.set:e.share):null;set(n)};
+ for(const x of el.querySelectorAll('[name=md]'))x.onchange=()=>{const n=C();n.mode=x.value;KEPT[x.value==='keep'?'add':'delete'](u);n.share=x.value==='share'?(ref?ref.c.set:e.share):null;set(n)};
  for(const x of el.querySelectorAll('[data-rec]'))x.onchange=()=>{const n=C();n.rows[x.dataset.rec].rec=x.checked;set(n)};
  for(const x of el.querySelectorAll('[data-val]'))x.onchange=()=>{const n=C();n.rows[x.dataset.val].val=Math.min(99,Math.max(0,Math.round(+x.value||0)));set(n)};
  for(const x of el.querySelectorAll('[data-del]'))x.onclick=()=>{const n=C();n.rows.splice(+x.dataset.del,1);set(n)};
@@ -812,7 +832,7 @@ function editor(){const el=$('ed');if(!cur){el.innerHTML='<p class="m">Choose a 
  const addB=()=>{let b=$('ab').value.trim();if(!M.bset.has(b)){const q=b.toLowerCase(),c=M.b.filter(k=>race(k)===rc&&bname(k).toLowerCase()===q);if(c.length===1)b=c[0];else if(c.length>1){$('aw').textContent=c.length+' buildings have that name. Pick the right one from the list.';return}}if(!M.bset.has(b)){$('aw').textContent='Pick a building from the list that appears as you type.';return}if(e.rows.some(x=>x.b===b)){$('aw').textContent='That building is already in the list.';return}const n=C();n.rows.push({b,rec:true,val:e.mode==='own'?2:0});set(n)};
  $('add').onclick=addB;$('ab').onkeydown=x=>{if(x.key==='Enter')addB()}}
 $('q').oninput=list;$('flt').onchange=list;
-$('save').onclick=()=>{const bad=[...E].filter(([u,e])=>problems(u,e,true).length);if(bad.length){cur=bad[0][0];list();editor();say(uname(cur)+' cannot be recruited as it is set up now. Fix it or undo its changes, then save again.',true);scrollTo(0,0);return}
+$('save').onclick=()=>{const bad=[...E].filter(([u,e])=>problems(u,e,true).length);if(bad.length){cur=bad[0][0];list();editor();say('Not saved. '+uname(cur)+': '+problems(cur,E.get(cur),true).join(' '),true);scrollTo(0,0);return}
  busy(async()=>{const D=$('tg').value&&mods.find(p=>p.name===$('tg').value);
  if(D){const by=await into(D),r=await store(D.name,by);await reopen(D.name,by,r.h,p=>p===D);say(r.msg+' Its change log has a new entry.');return}
  const nm=$('nm').value.replace(/[\\/:*?"<>|]+/g,'').trim();if(!nm.replace(/^!+/,'')){say('Give the patch a name first.',true);return}

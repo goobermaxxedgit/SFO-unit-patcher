@@ -79,6 +79,9 @@ SFO and the base game also limit units in a second way. The unit keeps `campaign
 **Did not work**
 - Naming the faction in `building_units_allowed_tables`: the unit disappeared for that faction too.
 - Removing the race permission with `twad_key_deletes_tables`: other factions kept the unit.
+- Removing a mod's row in `building_units_allowed_tables` with `twad_key_deletes_tables`: the building kept recruiting the unit.
+
+**To take away a mod's row, write that mod's table file again without it** (same path and file name, in a pack that loads first). Confirmed in game for permissions and for recruitment buildings. Keep every other row in the file. Different units can share the same `key` in different files, so match on key and unit.
 - Deleting building entries and adding new ones: the unit went missing. Correct the existing entries with the same keys instead.
 
 Also check that the mod's military groups exist in SFO. Some mods use groups that SFO does not have.
